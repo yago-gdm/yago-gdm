@@ -2,7 +2,7 @@
 
 **Data Engineer · Azure & Databricks**
 
-I design and build lakehouse data platforms on Azure and Databricks: ingestion, Medallion architecture (Bronze → Silver → Gold), Unity Catalog governance and CI/CD for data pipelines. About 9 years working with data, from industrial analytics to cloud data engineering.
+I design and build lakehouse data platforms on Azure and Databricks: ingestion, Medallion architecture (Bronze → Silver → Gold), Unity Catalog governance and CI/CD for data pipelines. About 9 years working with data, from analytics to cloud data engineering.
 
 ### 🛠️ Stack
 
